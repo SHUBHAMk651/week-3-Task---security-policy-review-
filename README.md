@@ -1,1 +1,3 @@
 # week-3-Task---security-policy-review-
+
+This repository is created for Week 3 Task: Security Policy Review. The main objective of this task is to review the existing security policies of an organization in detail and to understand how effectively they protect sensitive data, systems, and users from modern cyber threats. In today's digital environment, security policies are not just formal documents, they are the foundation of an organization's overall security posture. A weak or outdated policy can lead to data breaches, unauthorized access, financial loss, and loss of customer trust. Therefore, regular review and improvement of these policies is very important.
